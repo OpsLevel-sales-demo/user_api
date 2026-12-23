@@ -21,3 +21,4 @@ pre-commit
 
 # Install the SolidFire SDK for Python
 solidfire-sdk-python
+pyyaml>=6.0.5 # not directly required, pinned by Snyk to avoid a vulnerability
